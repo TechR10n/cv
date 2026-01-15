@@ -120,7 +120,7 @@ def generate_markdown(cv: dict, include_about: bool = False) -> str:
 
     # Experience
     if experience := cv.get("experience"):
-        lines.append("## Experience")
+        lines.append("## Consulting Experience")
         lines.append("")
         
         for job in experience:
@@ -136,7 +136,7 @@ def generate_markdown(cv: dict, include_about: bool = False) -> str:
     
     # Early Career
     if early := cv.get("early_career"):
-        lines.append("## Early Career")
+        lines.append("## Industry and Military Experience")
         lines.append("")
         
         for job in early:
@@ -410,7 +410,7 @@ def generate_docx(cv: dict, output_path: Path) -> bool:
     
     # Experience
     if experience := cv.get("experience"):
-        _docx_heading(doc, "Experience", level=1)
+        _docx_heading(doc, "Consulting Experience", level=1)
         for job in experience:
             _docx_job(doc, job)
     
@@ -422,7 +422,7 @@ def generate_docx(cv: dict, output_path: Path) -> bool:
     
     # Early Career
     if early := cv.get("early_career"):
-        _docx_heading(doc, "Early Career", level=1)
+        _docx_heading(doc, "Industry and Military Experience", level=1)
         for job in early:
             _docx_early_career(doc, job)
     
