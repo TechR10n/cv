@@ -1,0 +1,105 @@
+% Technical Resume LaTeX Template
+% Dense layout with clear visual hierarchy
+
+\documentclass[10pt,letterpaper]{article}
+
+% Tight margins for information density
+\usepackage[top=0.5in, bottom=0.5in, left=0.6in, right=0.6in]{geometry}
+
+% Packages
+\usepackage{fontspec}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{parskip}
+\usepackage{tikz}
+\usepackage{tabularx}
+\usepackage{array}
+
+% Colors - professional blue-gray palette
+\definecolor{headercolor}{RGB}{30,60,90}
+\definecolor{headerbg}{RGB}{240,244,248}
+\definecolor{subheadercolor}{RGB}{40,40,40}
+\definecolor{linkcolor}{RGB}{0,90,160}
+\definecolor{rulecolor}{RGB}{30,60,90}
+\definecolor{lightgray}{RGB}{120,120,120}
+\definecolor{accentbar}{RGB}{30,60,90}
+
+% Font configuration
+\setmainfont{Source Sans 3}[
+    BoldFont = Source Sans 3 Bold,
+    ItalicFont = Source Sans 3 Italic,
+    Scale = 0.95
+]
+
+% Hyperlink styling - subtle
+\hypersetup{
+    colorlinks=true,
+    linkcolor=linkcolor,
+    urlcolor=linkcolor,
+    pdfborder={0 0 0},
+}
+
+% Section: Major headers (Experience, Education, Skills)
+% Box with background color
+\titleformat{\section}
+    {\large\bfseries\color{headercolor}}
+    {}{0em}{\MakeUppercase}[\color{rulecolor}\titlerule]
+\titlespacing*{\section}{0pt}{14pt}{8pt}
+
+% Subsection: Company/Institution names
+% Bold with accent line
+\titleformat{\subsection}
+    {\normalsize\bfseries\color{subheadercolor}}
+    {\color{accentbar}\rule[-2pt]{3pt}{12pt}\hspace{6pt}}{0em}{}
+\titlespacing*{\subsection}{0pt}{12pt}{4pt}
+
+% Subsubsection: Project/Role names
+% Indented, slightly smaller
+\titleformat{\subsubsection}
+    {\small\bfseries\color{subheadercolor}}
+    {\hspace{12pt}}{0em}{}
+\titlespacing*{\subsubsection}{0pt}{8pt}{2pt}
+
+% Paragraph: Context/Approach/Outcome labels
+\titleformat{\paragraph}[runin]
+    {\small\bfseries\color{lightgray}}
+    {}{0em}{}[:]
+\titlespacing*{\paragraph}{12pt}{4pt}{6pt}
+
+% Compact lists with indent
+\setlist[itemize]{
+    leftmargin=2em,
+    itemsep=1pt,
+    parsep=0pt,
+    topsep=3pt,
+    label={\color{accentbar}\textbullet}
+}
+
+% Tight paragraph spacing
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+
+% Pandoc tightlist command
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}}
+
+% Custom commands
+\newcommand{\daterange}[1]{\hfill\textit{\small #1}}
+\newcommand{\techstack}[1]{\textbf{Stack:} \small #1}
+\newcommand{\skills}[1]{\textbf{Skills:} \small #1}
+
+% Job title line with date - use in markdown as **Title** | Date | Location
+\newcommand{\jobtitle}[1]{\textbf{#1}}
+
+% Metadata line styling (for title | date | location lines)
+\newcommand{\metaline}[1]{{\small\color{lightgray}#1}}
+
+% Document
+\begin{document}
+\pagestyle{empty}
+
+$body$
+
+\end{document}

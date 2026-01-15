@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Output files (generated)
+output/
+
+# Python cache
+__pycache__/
+*.pyc
+.mypy_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store

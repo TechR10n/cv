@@ -1,0 +1,616 @@
+# CV Data Source
+# Edit this file, then run: python build.py
+
+meta:
+  author_first: ryan
+  author_last: hammang
+  
+contact:
+  name: Ryan Hammang
+  headline: Databricks Solution Architect | Unity Catalog | MLOps | Lakehouse Architecture
+  location: Atlanta, GA
+  email: ryan@mementropy.io
+  linkedin: linkedin.com/in/ryan-hammang-b256759
+  github: github.com/rhammang
+
+# LinkedIn About section - first person, narrative
+about: |
+  I architect enterprise data platforms on Databricks, specializing in Unity Catalog migrations, MLOps implementations, and lakehouse governance. Currently building Mementropy Labs---a research and engineering consultancy---and developing open-source tooling for Databricks governance assessment.
+
+  My background spans electrical engineering, economics, and a decade in financial services before pivoting to data architecture. I think in terms of information theory and first principles, and I'm conducting dissertation research applying Shannon's channel coding theory to memetics.
+
+  Currently exploring: Principal/Staff architect roles, Databricks practice leadership, or technical advisory positions where I can drive platform modernization at scale.
+
+experience:
+  - company: Mementropy Labs
+    title: Founder & Principal
+    start: 2026-01
+    end: present
+    location: Atlanta, GA
+    summary: |
+      Research and engineering consultancy specializing in enterprise data platforms, Databricks architecture, and applied information theory.
+    
+    sections:
+      - name: Advisory & Consulting
+        bullets:
+          - Deliver Databricks architecture assessments, Unity Catalog migrations, and MLOps implementations for Fortune 500 clients across financial services, healthcare, pharmaceutical, and manufacturing industries
+          - Design lakehouse architectures, medallion patterns, and governance frameworks aligned with well-architected principles
+          - Provide training, enablement workshops, and Center of Excellence development for enterprise data teams
+      
+      - name: Open Source & Product Development
+        bullets:
+          - Created Vitrify, open-source Databricks governance assessment engine with automated multi-workspace scanning, Unity Catalog analysis, and prioritized remediation recommendations
+          - Built tooling for CI/CD-integrated continuous governance monitoring
+      
+      - name: Research
+        bullets:
+          - Conducting dissertation research applying Shannon information theory to memetics, investigating compression as a predictor of idea propagation
+          - Published technical content on RAG pipelines, Unity Catalog migration patterns, and MLOps implementation
+    
+    technologies:
+      - Databricks
+      - Unity Catalog
+      - Delta Lake
+      - MLflow
+      - Mosaic AI
+      - Vector Search
+      - AWS
+      - Azure
+      - Terraform
+      - Python
+
+  - company: Slalom Consulting
+    title: Databricks Principal Solution Architect
+    start: 2024
+    end: 2026
+    
+    projects:
+      - name: Unity Catalog Migration & Platform Modernization
+        industry: Financial Services / Insurance
+        date: 2025
+        context: |
+          Fortune 100 insurance company with fragmented Databricks governance needed to modernize their Unified Data Platform (UDP) with Unity Catalog while addressing platform gaps, DataOps maturity, and data engineering velocity constraints.
+        approach: |
+          Led comprehensive platform assessment identifying governance gaps, medallion architecture limitations, and DataOps bottlenecks; architected Unity Catalog migration framework; developed modernization roadmap including DABs adoption, service principal patterns, and metadata enrichment strategy.
+        outcome: |
+          Delivered platform assessment with actionable recommendations, Unity Catalog migration framework, and strategic roadmap addressing data discovery, access control, and regulatory compliance requirements.
+        skills:
+          - Solution Architecture
+          - Platform Assessment
+          - Unity Catalog Design
+          - DataOps Strategy
+          - Stakeholder Engagement
+          - Technical Advisory
+        technologies:
+          - Databricks
+          - Unity Catalog
+          - Databricks Asset Bundles (DABs)
+          - Delta Lake
+          - Azure
+          - Terraform
+          - Collibra
+
+      - name: Mosaic AI RAG Pipeline Implementation
+        industry: Healthcare / Health Insurance
+        date: 2025
+        context: |
+          Fortune 100 health insurer with large corpus of policy documents, clinical guidelines, and operational procedures needed AI-powered information retrieval to reduce manual knowledge work while maintaining HIPAA compliance.
+        approach: |
+          Led 4-person team to design and implement greenfield RAG pipeline on Databricks using Unity Catalog volumes, token-aware document chunking, BGE embeddings, and Delta Sync Vector Search---deployed via Databricks Asset Bundles with environment promotion.
+        outcome: |
+          Delivered production RAG pipeline with multi-format document parsing (PDF, HTML, DOCX), distributed chunking with metadata preservation, and semantic search indexing---establishing foundation for enterprise AI capabilities.
+        skills:
+          - RAG Architecture
+          - MLOps
+          - Team Leadership
+          - Document Engineering
+          - Vector Search Design
+          - Production Deployment
+        technologies:
+          - Databricks
+          - Mosaic AI
+          - Unity Catalog
+          - Vector Search
+          - Delta Lake
+          - DABs
+          - MLflow
+          - PySpark
+          - LangChain
+          - PyMuPDF
+          - Python
+
+      - name: IoT Data Platform Migration
+        industry: Automotive Manufacturing
+        date: 2025
+        context: |
+          Major US auto manufacturer with North American manufacturing plants running legacy on-premises IoT systems needed to modernize for real-time analytics and predictive maintenance capabilities.
+        approach: |
+          Leading architecture design for on-premises to Databricks migration, implementing streaming ingestion patterns with medallion architecture, and enabling cross-plant analytics through a unified data platform.
+        outcome: |
+          Architecting scalable IoT data platform with near-real-time streaming, cross-plant visibility, and foundation for predictive maintenance---replacing batch-constrained legacy systems.
+        skills:
+          - Solution Architecture
+          - IoT Data Engineering
+          - Streaming Architecture
+          - Manufacturing Analytics
+          - Platform Migration
+        technologies:
+          - Databricks
+          - Delta Lake
+          - Structured Streaming
+          - Azure IoT Hub
+          - Event Hub
+          - Python
+          - SQL
+
+      - name: AI-Powered Sentiment Analysis for Faculty Evaluations
+        industry: Higher Education / Academic Medicine
+        date: 2025
+        context: |
+          Ivy League medical school needed to automate analysis of student feedback and faculty evaluations to identify teaching quality issues, professionalism concerns, and opportunities for improvement at scale.
+        approach: |
+          Architected POC comparing traditional ML (XGBoost, BERT) against Generative AI (DBRX, Llama) for multi-label classification, leveraging MLflow 3.x GenAI features and Unity Catalog governance on Databricks.
+        outcome: |
+          Delivering a comprehensive model comparison framework with human feedback collection, targeting Kappa >=0.6 and F1 >=0.8 for teaching quality classification.
+        skills:
+          - Solution Architecture
+          - ML Pipeline Design
+          - GenAI Implementation
+          - MLflow 3.x
+          - Unity Catalog Governance
+          - Stakeholder Engagement
+        technologies:
+          - Databricks
+          - MLflow 3.x
+          - Unity Catalog
+          - DBRX
+          - Llama
+          - XGBoost
+          - scikit-learn
+          - BGE Embeddings
+          - Python
+          - PySpark
+
+      - name: Clinical Outcomes Analysis & SparkR Optimization
+        industry: Pharmaceutical & Life Sciences
+        date: 2025
+        context: |
+          Mid-cap pharmaceutical company needed real-world evidence generation for the first FDA-approved MASH treatment, requiring complex survival analysis across claims/EHR data with propensity score matching and competing risk models.
+        approach: |
+          Provided technical advisory and hands-on refactoring of SparkR-based clinical outcomes pipeline, designed modular feature engineering architecture, resolved Posit Workbench/Databricks integration issues, and delivered platform standardization recommendations.
+        outcome: |
+          Delivered comprehensive feature engineering framework, SparkR optimization recommendations achieving 5-20x performance improvement potential, and platform configuration guidance (OAuth, LTS standardization, library pre-installation).
+        skills:
+          - Solution Architecture
+          - SparkR/Sparklyr Optimization
+          - Clinical Data Engineering
+          - Platform Integration
+          - Technical Advisory
+        technologies:
+          - Databricks
+          - SparkR/Sparklyr
+          - Posit Workbench
+          - Delta Lake
+          - R
+          - RMarkdown
+          - Optum Claims/EHR Data
+
+  - company: Capgemini, Insights & Data North America
+    title: Senior AI/ML Software Engineer
+    start: 2019
+    end: 2024
+    
+    sections:
+      - name: Databricks Center of Excellence
+        bullets:
+          - Led design and delivery of advanced analytics and ML solutions on Databricks Unified Analytics Platform across multiple client engagements
+          - Served as Databricks evangelist providing partner enablement through workshops, mentoring, and architecture guidance
+        certifications:
+          - Databricks Solution Architect Champion
+          - Databricks Platform Administrator (Azure, AWS)
+      
+      - name: Azure Center of Excellence
+        bullets:
+          - Tiger team lead for client escalations; administered practice Azure subscription
+          - Delivered reference architectures and proof-of-concepts supporting sales pursuits across industry verticals
+        certifications:
+          - Microsoft AI Engineer Associate (AI-102)
+      
+      - name: People Management
+        bullets:
+          - Mentored junior consultants across data engineering, data science, and ML engineering disciplines
+    
+    projects:
+      - name: Databricks Platform Administration & MLOps Implementation
+        industry: Retail / Automotive Services
+        date: 2024
+        context: |
+          National tire retailer needed to establish enterprise Databricks platform with Unity Catalog governance, ML pipeline infrastructure, and cost controls to support large-scale data operations across retail locations.
+        approach: |
+          Served as Databricks account owner managing workspace administration, designed UC-enabled architecture for stage/production environments, built ML ETL and featurization pipelines, implemented CI/CD practices, and created monitoring dashboards for operational visibility.
+        outcome: |
+          Delivered production-ready Databricks platform with Unity Catalog governance, curated data pipelines (store calendars, products, invoices, weather), MLOps documentation, and CI pipelines enabling efficient large-scale retail analytics.
+        skills:
+          - Databricks Administration
+          - Platform Architecture
+          - MLOps
+          - CI/CD Implementation
+          - Cost Management
+          - Developer Enablement
+        technologies:
+          - Databricks
+          - Unity Catalog
+          - Delta Lake
+          - Apache Spark
+          - AWS S3
+          - Redshift
+          - Python
+          - SQL
+
+      - name: Distributor Sales Data Harmonization Platform
+        industry: Consumer Packaged Goods
+        date: 2022-2023
+        context: |
+          Global energy drink company needed to consolidate and harmonize sales data from dozens of distributors and foodservice providers to enable market reach analytics, geo-optimized sales deployment, and demand forecasting.
+        approach: |
+          Led team to design multi-hop data lake architecture on AWS, implemented ETL pipelines as standalone AWS Glue Jobs, created reusable transformation library, and later architected migration to Azure Synapse and Databricks.
+        outcome: |
+          Delivered harmonized data platform integrating 800K+ distributor records monthly, enabling unified retailer analytics across diverse data sources with standardized product and location hierarchies.
+        skills:
+          - Data Architecture
+          - ETL Development
+          - Team Leadership
+          - Multi-Cloud Migration
+          - Code Review
+          - Client Education
+        technologies:
+          - AWS Glue
+          - S3
+          - EMR
+          - Lambda
+          - Azure Synapse
+          - Databricks
+          - SparkR
+          - PySpark
+          - Python
+
+      - name: Environmental ML Pipeline
+        industry: Chemical Manufacturing
+        date: Jul 2022 - Jan 2023
+        context: |
+          Fortune 500 chemical manufacturer needed real-time monitoring and prediction of N2O pollutant removal efficiency to ensure environmental compliance and optimize plant operations.
+        approach: |
+          Led 4-person team to design end-to-end ML pipeline ingesting IoT sensor and data historian streams, built predictive models in scikit-learn and SparkML, and served real-time predictions to PowerBI dashboards via Databricks Serverless SQL.
+        outcome: |
+          Enabled real-time predictive monitoring of pollutant removal performance, automated compliance alerting, and reduced manual monitoring overhead.
+        skills:
+          - ML Pipeline Architecture
+          - Team Leadership
+          - IoT Data Engineering
+          - Feature Engineering
+          - Dashboard Integration
+        technologies:
+          - Databricks
+          - Apache Spark
+          - scikit-learn
+          - SparkML
+          - Seeq
+          - PowerBI
+          - Azure
+
+      - name: Deep Reinforcement Learning & ML Pipeline
+        industry: Telecommunications
+        date: Oct 2021 - Jun 2022
+        context: |
+          Global telecom provider processing billions of IoT events and Per-Call Measurement Data (PCMD) needed intelligent optimization across fragmented hybrid cloud infrastructure spanning AWS, Azure, and on-premise Cloudera.
+        approach: |
+          Designed end-to-end ML orchestration pipeline, implemented Deep Reinforcement Learning for network optimization, and deployed supervised/unsupervised models across cross-cloud Kubernetes environments.
+        outcome: |
+          Enabled real-time anomaly detection across IoT streams, reduced network incident response time, and established a reusable ML deployment pattern across three cloud environments.
+        skills:
+          - Machine Learning Engineering
+          - Solution Architecture
+          - Cross-Cloud Deployment
+          - Algorithm Optimization
+          - Technical Implementation
+        technologies:
+          - Databricks
+          - Apache Spark
+          - Kubernetes
+          - AWS
+          - Azure
+          - Cloudera
+          - Python
+          - Deep Learning Frameworks
+
+      - name: Enterprise Data Warehouse Migration
+        industry: Automotive Manufacturing
+        date: Oct 2020 - Sep 2021
+        context: |
+          Major automotive manufacturer with aging DB2 data warehouse needed to modernize to cloud-native analytics platform while maintaining business continuity during a critical period of supply chain disruption.
+        approach: |
+          Led 8-member offshore team to architect and execute migration to Azure Synapse, built reusable ETL job library in Databricks, and orchestrated end-to-end workflows via Azure Data Factory.
+        outcome: |
+          Successfully migrated enterprise data warehouse to Azure Synapse, delivered standardized ETL framework reducing future development time, and enabled modern analytics capabilities.
+        skills:
+          - Data Architecture
+          - Team Leadership
+          - Migration Planning
+          - ETL Development
+          - Offshore Team Management
+        technologies:
+          - Azure Synapse Analytics
+          - Databricks
+          - Apache Spark
+          - Azure Data Factory
+          - DB2
+
+      - name: ML Feature Engineering & Azure Databricks Platform
+        industry: Consumer Packaged Goods
+        date: Jan 2020 - Sep 2020
+        context: |
+          Global CPG company needed scalable ML infrastructure to support deep learning initiatives across product analytics, supply chain optimization, and consumer insights.
+        approach: |
+          Built end-to-end ML workflows on Azure Databricks using Delta Lake, developed feature engineering pipelines with Spark MLlib (regression, clustering, GMMs), and processed multi-format enterprise data for deep learning model consumption.
+        outcome: |
+          Delivered production ML feature platform with highly available feature pipelines, established Gitflow practices on enterprise SCM GitHub, and enabled scalable data processing for deep learning workloads.
+        skills:
+          - Feature Engineering
+          - ML Pipeline Development
+          - Spark MLlib
+          - ETL Development
+          - Data Engineering
+        technologies:
+          - Azure Databricks
+          - Delta Lake
+          - Azure Data Lake
+          - Azure Data Factory
+          - Spark MLlib
+          - PySpark
+          - Scala
+          - Apache Spark
+
+      - name: AWS to Azure Data Lake Migration
+        industry: Consumer Packaged Goods
+        date: Oct 2019 - Mar 2020
+        context: |
+          Global CPG company needed to migrate data lake architecture from AWS (Redshift, S3) to Azure while integrating real-time data from public RESTful API endpoints.
+        approach: |
+          Led migration to Azure Data Lake using Synapse Analytics Spark Pools, designed RESTful API ingestion application with Akka and Python, transformed data to Parquet for Serverless SQL Pool consumption, and operationalized with Azure Data Factory pipelines.
+        outcome: |
+          Delivered production data lake on Azure with automated API ingestion, Parquet-based analytics layer, and CI/CD deployment via Azure Pipelines.
+        skills:
+          - Cloud Migration
+          - Data Engineering
+          - API Integration
+          - ETL Development
+          - CI/CD Pipeline Design
+        technologies:
+          - Azure Synapse Analytics
+          - Azure Data Lake
+          - Azure Data Factory
+          - Azure Pipelines
+          - AWS Redshift
+          - AWS S3
+          - Akka
+          - Python
+          - Parquet
+
+other_experience:
+  - name: Unified Analytics Platform & MLOps Implementation
+    industry: Consumer Packaged Goods
+    date: Oct 2019 - Jun 2020
+    context: |
+      Privately-owned beverage company operated on legacy SQL Server (SSIS), Excel macros, and EDI workflows---limiting analytics capabilities and ML adoption.
+    approach: |
+      Led platform modernization replacing legacy systems with Databricks Delta Lake and MLflow, built Kafka streaming pipelines from advertising platforms (Google Ads, Facebook, Amazon), developed sales prediction models using retailer data, and established Azure DevOps CI/CD practices.
+    outcome: |
+      Delivered unified analytics platform with MLflow model lifecycle management, real-time advertising dashboards, sales prediction models (geo-optimization, forecasting, demand elasticity), and production Flask applications on Azure.
+    skills:
+      - MLOps
+      - Platform Modernization
+      - Streaming Architecture
+      - Sales Analytics
+      - DevOps Leadership
+      - Team Leadership
+    technologies:
+      - Azure Databricks
+      - Delta Lake
+      - MLflow
+      - Apache Kafka
+      - Apache Spark
+      - Azure DevOps
+      - Python
+      - Scala
+      - PowerBI
+
+  - name: ML Feature Engineering & Databricks Development
+    industry: Food & Beverage / Retail
+    date: Apr 2019 - Oct 2019
+    context: |
+      Global coffee retailer needed scalable feature engineering infrastructure to support deep learning models for customer analytics and operational optimization.
+    approach: |
+      Developed ML workflow infrastructure on Azure Databricks using Delta Lake, designed and deployed feature engineering pipelines with Spark MLlib (regression, clustering, GMMs), and processed multi-format data (Parquet, JSON, CSV) for deep learning model consumption.
+    outcome: |
+      Delivered production feature engineering platform with highly available ML features, established Gitflow practices on enterprise GitHub, and enabled scalable data processing for deep learning workloads.
+    skills:
+      - Feature Engineering
+      - ML Pipeline Development
+      - Spark MLlib
+      - ETL Development
+      - Data Engineering
+    technologies:
+      - Azure Databricks
+      - Delta Lake
+      - Azure Data Lake
+      - Azure Data Factory
+      - Spark MLlib
+      - PySpark
+      - Scala
+      - Apache Spark
+
+  - name: Display Quality Analytics & ML-Based Defect Detection
+    industry: Technology / Hardware Manufacturing
+    date: Jan 2018 - Jan 2019
+    context: |
+      Global technology company needed unified analytics platform for display manufacturing quality control across in-house and overseas factories, integrating data from multiple specialized measurement systems.
+    approach: |
+      Built data integration pipelines from proprietary measurement systems (photometric, colorimetric), implemented computer vision-based mura detection using OpenCV and PySpark, and modernized legacy Excel-based reporting to C#/Python stack with SQL Server backend.
+    outcome: |
+      Delivered unified quality analytics platform with ML-based anomaly detection, automated reporting via Power BI, and normalized data enabling repeatability/reproducibility analyses across global manufacturing sites.
+    skills:
+      - Data Engineering
+      - Computer Vision
+      - ETL Development
+      - Legacy Modernization
+      - IoT Integration
+      - Data Visualization
+    technologies:
+      - Azure
+      - HDInsight
+      - Databricks
+      - Apache Spark
+      - OpenCV
+      - Kafka
+      - Python
+      - C#
+      - SQL Server
+      - Power BI
+
+early_career:
+  - company: Karman Space & Defense, Systima Division
+    title: Electronics Design Engineer
+    type: Contract
+    start: 2017
+    end: 2018
+    description: |
+      Collaborated with multidisciplinary engineering staff in developing and integrating electromechanical systems and electronics products.
+    highlights:
+      - "Design Challenge: Program's legacy 8-bit MCU-based system was too large to fit into a smaller re-specified volume when the customer's size specification changed. The system needed to withstand temperatures up to 200 degrees C."
+      - "Design Solution: Designed a Microsemi/Actel FPGA platform (Libero) with a High-Rel Analog Devices ADC that reduced the footprint by half. Circuit design, component library management, and simulation completed in Mentor Graphics PADS, including DxDesigner, Layout, HyperLYNX-HSPICE tools to manage EMI/thermal."
+    technologies:
+      - Python
+      - Agilent Technologies iLab
+      - HyperLYNX
+      - MentorGraphics PADS
+      - Bash Shell
+      - VHDL
+      - SPICE
+      - Verilog
+      - Motorola 8-bit Assembler
+
+  - company: J.P. Morgan Chase
+    title: Volatility Trader
+    note: f/k/a Washington Mutual
+    start: 2002
+    end: 2008
+    description: |
+      Tactically managed a $20 billion option book consisting of Treasury Futures Options, Eurodollar Futures Options, and Swaptions with a typical weekly transaction volume of $2 billion.
+    sections:
+      - name: Valuation and Pricing Systems
+        bullets:
+          - Primary modeler of derivative structures using Yield Book, FinCAD, Bloomberg, Bear Stearns BondStudio, PolyPaths, and QRM
+          - Applied expert Yield Book knowledge to create the group's TradeAnalyzer tool that reduced the processing time of pre-trade analytics and document creation by 95%
+      - name: Analysis & Strategy
+        bullets:
+          - Analyzed historical scenarios of alternative strategies to demonstrate the relative performance of various swaption structures to minimize option decay during varying market regimes (time-series analysis)
+          - Designed presentations of investment portfolio results for the Market Risk and Asset-Liability Committees (C-Level)
+          - Applied monitoring/rebalancing algorithms using constant proportion portfolio insurance techniques and Principal Components and other Factors Analysis with SPSS
+      - name: Industry Analysis
+        bullets:
+          - Performed extensive mortgage industry analysis by integrating publicly disseminated financial statements and historical market data across several asset classes to appraise expected competitor behavior during alternative market scenarios using Yield Book, MS Excel, and MS Access
+
+  - company: The Boeing Company
+    title: Industrial Engineer
+    start: 2001
+    end: 2002
+    bullets:
+      - Maintained budget and performance metrics of factory processes to analyze the impacts on profit and loss projections using SQL and Minitab software to perform Design of Experiments, Hypothesis Generation and Testing, Residual Analysis, Gage Repeatability and Reliability Analysis
+      - Excessive part travel through an array of manufacturing cells was solved by rigorously applying GE Aircraft Engines' six-sigma process to define and remove several production bottlenecks (Earned Green Belt)
+      - F-22 program was relying on several ad hoc Microsoft Excel files and manually-edited PowerPoint graphics to analyze WBS and Project Management progress. A VisualBasic-driven (.NET platforms were unavailable) program was created to consolidate several Excel workbooks into formats for Defense Contracts.
+
+  - company: United States Navy
+    title: Scout-Sniper Platoon Medic (Hospital Corpsman)
+    start: 1993
+    end: 1998
+    description: |
+      Provided emergency medical care in high-stress environments as a field medic in a Marine Corps intelligence-gathering team. Before USMC duty, rendered medical care as an Intensive Care Unit technician.
+
+education:
+  - institution: Montana State University
+    degree: BSEE in Electrical Engineering
+    capstone:
+      title: "Industrial IoT"
+      description: |
+        Founded an IoT data curation company to solve problems for SMB R&D customers. Remote device hardware uses Xilinx SoC FPGA (ARM Cortex A9) connected to a cloud-based (AWS/Digital Ocean) technology stack (MEAN), streamlining the process of sensing, collecting, analyzing, and visualizing physical data collected by remote electronic sensors and displayed via web/mobile interfaces. LabRaven was selected and hosted by Blackstone LaunchPad's 406 Labs.
+
+  - institution: Montana State University
+    degree: BS in Economics
+    minor: Business (Management, Marketing, Accounting, Operations Research)
+
+  - institution: Seattle University
+    degree: Master of Science, Finance
+    highlights:
+      - Studied theory and management of hedge funds while simulating various alternative investment strategies, including relative-value, event-driven, equity-neutral, and global asset allocation
+      - Built models to compute performance attribution of alternative investment choices based on peer group comparisons, broad market indexes, investment-style indexes, and custom benchmarks
+      - Built dozens of detailed valuation models in Excel using SEC Edgar and Bloomberg Databases
+      - "Applied Econometrics: Linear/non-linear least squares regression, probit, and logit models"
+
+certifications:
+  - name: Databricks Solution Architect Champion
+    issuer: Databricks
+  - name: Databricks Platform Administrator (Azure)
+    issuer: Databricks
+  - name: Databricks Platform Administrator (AWS)
+    issuer: Databricks
+  - name: Microsoft AI Engineer Associate (AI-102)
+    issuer: Microsoft
+
+skills:
+  platforms:
+    - Databricks
+    - Unity Catalog
+    - Delta Lake
+    - MLflow
+    - Mosaic AI
+    - Vector Search
+    - Apache Spark
+    - Apache Kafka
+  
+  cloud:
+    - Azure (Synapse, Data Lake, Data Factory, DevOps)
+    - AWS (S3, Glue, EMR, Lambda, Redshift)
+    - Terraform
+  
+  languages:
+    - Python
+    - SQL
+    - PySpark
+    - Scala
+    - R
+    - SparkR/Sparklyr
+  
+  ml_ai:
+    - RAG Architecture
+    - MLOps
+    - Feature Engineering
+    - scikit-learn
+    - SparkML
+    - XGBoost
+    - LangChain
+    - Deep Learning
+  
+  architecture:
+    - Solution Architecture
+    - Lakehouse Architecture
+    - Data Governance
+    - Medallion Patterns
+    - Streaming Architecture
+  
+  domains:
+    - Financial Services
+    - Healthcare
+    - Pharmaceutical
+    - Manufacturing
+    - Retail
+    - CPG
